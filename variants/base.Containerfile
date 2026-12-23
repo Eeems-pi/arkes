@@ -91,6 +91,7 @@ RUN <<EOT
     atomic-state-overlay.service \
     os-daemon.service \
     os-checkupdates.timer \
+    fstrim.timer \
     systemd-timesyncd.service \
     pacman-initialize.service
   mkdir -p /var/lib/system
